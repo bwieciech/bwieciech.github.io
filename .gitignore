@@ -1,0 +1,17 @@
+# Local dependencies for scripts/render-post.cjs
+node_modules/
+npm-debug.log*
+
+# Local GitHub Pages builds
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/
+
+# Editor and desktop files
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
