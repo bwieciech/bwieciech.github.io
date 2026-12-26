@@ -1,0 +1,39 @@
+<svg viewBox="0 0 360 270" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="6" r="1" fill="#283336"/>
+    </pattern>
+    <g id="layer" stroke="#61e6be" stroke-width="1.5">
+      <rect x="-15" y="78" width="30" height="148" rx="8" fill="#152825"/>
+      <circle cy="96" r="5" fill="#111519"/>
+      <circle cy="124" r="5"/>
+      <circle cy="152" r="5"/>
+      <circle cy="180" r="5"/>
+      <circle cy="208" r="5"/>
+    </g>
+    <path id="links" d="M0 96l54 28m-54 0 54 28m-54 0 54 28m-54 0 54 28M0 96l54 56m-54-28 54 56m-54-28 54 56"/>
+  </defs>
+  <rect width="360" height="270" fill="url(#grid)"/>
+  <g fill="none" stroke="#61e6be">
+    <g stroke-opacity=".28">
+      <use href="#links" x="45"/>
+      <use href="#links" x="99"/>
+      <use href="#links" x="153"/>
+      <use href="#links" x="207"/>
+      <use href="#links" x="261"/>
+    </g>
+    <path d="M15 96h330M15 124h330M15 152h330M15 180h330M15 208h330" stroke-opacity=".8" stroke-width="1.5"/>
+  </g>
+  <g fill="#111519" opacity=".8">
+    <use href="#layer" x="45"/>
+    <use href="#layer" x="99"/>
+    <use href="#layer" x="261"/>
+    <use href="#layer" x="315"/>
+  </g>
+  <g fill="#61e6be">
+    <use href="#layer" x="153"/>
+    <use href="#layer" x="207"/>
+    <path d="M207 78V63a27 27 0 0 0-54 0v5" fill="none" stroke="#61e6be" stroke-width="2.5"/>
+    <path d="M153 75l-7-15 7 4 7-4z"/>
+  </g>
+</svg>
